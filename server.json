@@ -3,7 +3,11 @@
   "name": "co.datamagnet/datamagnet",
   "title": "Datamagnet",
   "description": "Live LinkedIn people, company, post and job data, ICP search and job-change signals for AI agents.",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "repository": {
+    "url": "https://github.com/datamagnet-co/datamagnet-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://www.datamagnet.co/mcp/?utm_source=mcp_registry&utm_medium=mcp_directory&utm_campaign=mcp_listing",
   "icons": [
     {
