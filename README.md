@@ -2,6 +2,8 @@
 
 [![Datamagnet MCP connector](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet/badges/score.svg)](https://glama.ai/mcp/connectors/co.datamagnet/datamagnet)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-datamagnet-co-datamagnet-mcp-1bc78d90/badge.svg)](https://www.tensorblock.co/mcp/servers/github-datamagnet-co-datamagnet-mcp-1bc78d90)
+
 Live LinkedIn people, company, post and job data, ICP search and job-change signals for AI agents, as a **hosted** MCP server.
 
 ```
